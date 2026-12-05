@@ -1,0 +1,10 @@
+{
+  "name": "Audio",
+  "version": "1.0.0",
+  "description": "Audio/sound effects for Arduboy Survival Shooter",
+  "keywords": ["arduboy", "audio", "sound", "tone"],
+  "authors": [{"name": "Project7"}],
+  "repository": {"type": "git"},
+  "frameworks": ["arduino"],
+  "platforms": ["atmelavr"]
+}

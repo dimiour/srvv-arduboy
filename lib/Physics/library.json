@@ -1,0 +1,10 @@
+{
+  "name": "Physics",
+  "version": "1.0.0",
+  "description": "Physics and collision resolution for Arduboy Survival Shooter",
+  "keywords": ["arduboy", "physics", "collision", "circles"],
+  "authors": [{"name": "Project7"}],
+  "repository": {"type": "git"},
+  "frameworks": ["arduino"],
+  "platforms": ["atmelavr"]
+}

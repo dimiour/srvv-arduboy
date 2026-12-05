@@ -1,0 +1,10 @@
+{
+  "name": "World",
+  "version": "1.0.0",
+  "description": "World and tilemap management for Arduboy Survival Shooter",
+  "keywords": ["arduboy", "world", "tiles", "collision"],
+  "authors": [{"name": "Project7"}],
+  "repository": {"type": "git"},
+  "frameworks": ["arduino"],
+  "platforms": ["atmelavr"]
+}

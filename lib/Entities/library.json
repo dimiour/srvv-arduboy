@@ -1,0 +1,10 @@
+{
+  "name": "Entities",
+  "version": "1.0.0",
+  "description": "Entity management (mobs, bullets, coins) for Arduboy Survival Shooter",
+  "keywords": ["arduboy", "entities", "mobs", "bullets"],
+  "authors": [{"name": "Project7"}],
+  "repository": {"type": "git"},
+  "frameworks": ["arduino"],
+  "platforms": ["atmelavr"]
+}

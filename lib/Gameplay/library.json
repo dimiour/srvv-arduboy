@@ -1,0 +1,10 @@
+{
+  "name": "Gameplay",
+  "version": "1.0.0",
+  "description": "Core gameplay logic for Arduboy Survival Shooter",
+  "keywords": ["arduboy", "gameplay", "game", "logic"],
+  "authors": [{"name": "Project7"}],
+  "repository": {"type": "git"},
+  "frameworks": ["arduino"],
+  "platforms": ["atmelavr"]
+}
